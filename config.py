@@ -1,0 +1,2 @@
+# config.py
+ELEVENLABS_API_KEY="sk_676dabd411d491f63db5cd4aef1e088e089c7950ec013085"
